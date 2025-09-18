@@ -1,0 +1,25 @@
+
+def recebido():
+    print("Objeto recebido.")
+
+def em_transito():
+    print("Objeto em trânsito.")
+
+def entregue():
+    print("Objeto entregue.")
+
+
+acoes = {
+    "RECEBIDO": recebido,
+    "EM_TRANSITO": em_transito,
+    "ENTREGUE": entregue
+}
+
+
+print("Iniciando rastreamento...\n")
+print("Status do rastreio:")
+
+
+acoes["RECEBIDO"]()
+acoes["EM_TRANSITO"]()
+acoes["ENTREGUE"]()
